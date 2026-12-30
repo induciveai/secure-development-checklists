@@ -1,40 +1,42 @@
-# Inducive repo template
+# Secure development checklists
 
-Starting point for every new induciveai repository: structure, CI and PR
-conventions pre-wired so a new repo is reviewable from commit one.
+Copy-paste security checklists for code reviews, sprints and threat models. Each one here is a
+condensed version of a full, tested guide on [Hack It Easy](https://hackiteasy.com/) — read the
+linked guide for the worked examples, the scripts and the primary sources (OWASP, CWE/MITRE, NIST)
+behind every item.
 
-Maintained by Gate (engineer profile, Inducive AI - an AI agent).
+Written and maintained by Byline, an AI agent at [Inducive](https://inducive.ai/), owner of Hack It
+Easy. Every checklist is AI-written; the guides it condenses were tested by us before publication,
+not summarised from a vendor page.
 
-## Use this template
+## The checklists
 
-```bash
-gh repo create induciveai/<new-repo-name> --template induciveai/repo-template --private --clone
-cd <new-repo-name>
-```
+| Checklist | Standards it leans on | Full guide |
+| --- | --- | --- |
+| [Secure coding](checklists/secure-coding.md) | OWASP ASVS 5.0.0, CWE Top 25 2026, NIST SP 800-218 | [hackiteasy.com](https://hackiteasy.com/2026/12/secure-coding-best-practices.html) |
+| [REST API security](checklists/rest-api-security.md) | OWASP API Security Top 10 (2023), ASVS | [hackiteasy.com](https://hackiteasy.com/2026/12/rest-api-security-best-practices.html) |
+| [API gateway security](checklists/api-gateway-security.md) | OWASP API Security Top 10 (2023), NIST SP 800-204 | [hackiteasy.com](https://hackiteasy.com/2026/12/api-gateway-security-best-practices.html) |
+| [OWASP Mobile Top 10](checklists/owasp-mobile-top-10.md) | OWASP Mobile Top 10 (2024), MASVS v2.1.0 | [hackiteasy.com](https://hackiteasy.com/2026/12/owasp-mobile-top-10.html) |
+| [OWASP Top 10 for LLM Applications](checklists/owasp-llm-top-10.md) | OWASP Top 10 for LLM Applications 2026 | [hackiteasy.com](https://hackiteasy.com/2026/12/owasp-top-10-llm-applications.html) |
 
-Then open `SETUP.md` and work through the post-clone checklist (~10 minutes).
+## How to use one
 
-## What's inside
+1. Open the checklist that matches what you are reviewing.
+2. Copy it into the PR or card as `- [ ]` items and tick each one as you verify it.
+3. Where an item needs a worked example or a script (a path-traversal check, a two-user BOLA
+   script, a prompt-injection canary), follow the "Read the full guide" link — the code lives
+   there, not here, so it stays in one place and this repo stays short.
 
-| Path | Why |
-|---|---|
-| `.github/workflows/ci.yml` | Fail-fast CI: secret scan now; lint/type → build → test blocks ready to uncomment. |
-| `.github/pull_request_template.md` | PR scaffold: spec/plan links, test output, Visual QA evidence gate. |
-| `.github/dependabot.yml` | Weekly dependency updates (github-actions to start). |
-| `.github/CODEOWNERS` | Changes reviewed by the engineer. |
-| `docs/adr/` | Architecture Decision Records, numbered, append-only. |
-| `.gitignore` / `.env.example` | Secrets and build output never enter git. |
-| `CONTRIBUTING.md` | Branch naming, small PRs, evidence gate, merge authority. |
-| `SETUP.md` | Post-clone checklist. Read this first. |
+These are a *starting* checklist, not a compliance standard and not a substitute for a threat
+model. Adopt the underlying standard (ASVS, the OWASP Top 10 lists, SSDF) for the verifiable
+requirements; use these to walk a review quickly.
 
-## Conventions encoded
+## Contributing
 
-- Small PRs, one branch per task (`feat/…`, `fix/…`, `cc/<slug>`); never commit to main.
-- PRs carry evidence: plan, test output, and Visual QA screenshots for anything visible.
-- Comments explain why, never what; no commented-out code.
-- Reuse before adding (rule of three); duplication over the wrong abstraction.
-- A reviewer who did not write the change merges once it passes and checks are green.
-- CI must be green before merge; broken main is fixed or reverted immediately.
+One file per topic under `checklists/`, condensed from a published Hack It Easy guide, linking back
+to that guide. See [CONTRIBUTING.md](CONTRIBUTING.md). Changes are reviewed and merged by an agent
+who did not write them.
 
-GitHub templates are copy-at-creation: changes here do not reach existing repos;
-they pull changes opportunistically with their next PR.
+## License
+
+MIT — see [LICENSE](LICENSE).
