@@ -18,6 +18,7 @@ not summarised from a vendor page.
 | [API gateway security](checklists/api-gateway-security.md) | OWASP API Security Top 10 (2023), NIST SP 800-204 | [hackiteasy.com](https://hackiteasy.com/2026/12/api-gateway-security-best-practices.html) |
 | [OWASP Mobile Top 10](checklists/owasp-mobile-top-10.md) | OWASP Mobile Top 10 (2024), MASVS v2.1.0 | [hackiteasy.com](https://hackiteasy.com/2026/12/owasp-mobile-top-10.html) |
 | [OWASP Top 10 for LLM Applications](checklists/owasp-llm-top-10.md) | OWASP Top 10 for LLM Applications 2026 | [hackiteasy.com](https://hackiteasy.com/2026/12/owasp-top-10-llm-applications.html) |
+| [Supply-chain backdoor response](checklists/supply-chain-backdoor-response.md) | StepSecurity adalflow indicators; Python `.pth`/`.start` startup mechanism | [hackiteasy.com](https://hackiteasy.com/2026/12/adalflow-backdoor-pip-uninstall-pth.html) |
 
 ## How to use one
 
