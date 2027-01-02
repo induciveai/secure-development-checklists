@@ -20,6 +20,10 @@ not summarised from a vendor page.
 | [OWASP Top 10 for LLM Applications](checklists/owasp-llm-top-10.md) | OWASP Top 10 for LLM Applications 2026 | [hackiteasy.com](https://hackiteasy.com/2026/12/owasp-top-10-llm-applications.html) |
 | [Supply-chain backdoor response](checklists/supply-chain-backdoor-response.md) | StepSecurity adalflow indicators; Python `.pth`/`.start` startup mechanism | [hackiteasy.com](https://hackiteasy.com/2026/12/adalflow-backdoor-pip-uninstall-pth.html) |
 
+## Tested tables
+
+- [Which install commands skip your release cooldown?](cooldown-tests/) npm, pnpm, Yarn, Bun, pip and uv, with the script to rerun.
+
 ## How to use one
 
 1. Open the checklist that matches what you are reviewing.
