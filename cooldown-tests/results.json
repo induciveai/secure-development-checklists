@@ -1,0 +1,761 @@
+{
+ "meta": {
+  "run_utc": "2027-01-02T16:16:24+00:00",
+  "cooldown_days": 7,
+  "npm": {
+   "package": "electron-to-chromium",
+   "newest": "1.5.518",
+   "newest_published": "2026-12-31T23:04:16.706000+00:00",
+   "old_enough": "1.5.515"
+  },
+  "pypi": {
+   "package": "boto3",
+   "newest": "1.45.11",
+   "newest_published": "2026-12-30T20:37:43.657855+00:00",
+   "old_enough": "1.45.8"
+  },
+  "void": []
+ },
+ "cases": [
+  {
+   "tool": "npm",
+   "version": "10.9.11",
+   "setting": "7",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 379ms\nnpm notice\nnpm notice New major version of npm available! 10.9.11 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.11",
+   "setting": "7",
+   "case": "range",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 313ms\nnpm notice\nnpm notice New major version of npm available! 10.9.11 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.11",
+   "setting": "7",
+   "case": "exact",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 315ms\nnpm notice\nnpm notice New major version of npm available! 10.9.11 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.11",
+   "setting": "7",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 224ms\nnpm notice\nnpm notice New major version of npm available! 10.9.11 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n"
+  },
+  {
+   "tool": "npm",
+   "version": "10.9.11",
+   "setting": "7",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 201ms\n"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "setting": "7",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 382ms\nnpm notice\nnpm notice New major version of npm available! 11.21.3 -> 12.2.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3\nnpm notice To update run: npm install -g npm@12.2.3\nnpm notice\n"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "setting": "7",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "\nadded 1 package in 331ms\n"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "setting": "7",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "npm error code ETARGET\nnpm error notarget No matching version found for electron-to-chromium@1.5.518 with a date before 12/26/2026, 9:46:31 PM.\nnpm error notarget In most cases you or one of your dependencies are requesting a package version that doesn't exist.\nnpm error A complete log of this run can be found in: <dir>/npmc/_logs/2027-01-02T16_16_31_906Z-debug-0.log\n"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "setting": "7",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 195ms\n"
+  },
+  {
+   "tool": "npm",
+   "version": "11.21.3",
+   "setting": "7",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 204ms\n"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "setting": "7",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 400ms\n"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "setting": "7",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "\nadded 1 package in 340ms\n"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "setting": "7",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "npm error code ETARGET\nnpm error notarget No matching version found for electron-to-chromium@1.5.518 with a date before 12/26/2026, 9:46:36 PM.\nnpm error notarget In most cases you or one of your dependencies are requesting a package version that doesn't exist.\nnpm error A complete log of this run can be found in: <dir>/npmc/_logs/2027-01-02T16_16_36_444Z-debug-0.log\n"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "setting": "7",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 218ms\n"
+  },
+  {
+   "tool": "npm",
+   "version": "12.2.3",
+   "setting": "7",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\nadded 1 package in 224ms\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "setting": "10080",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\n   \u2502                                                                      \u2502\n   \u2502                Update available! 10.34.10 \u2192 12.31.0.                 \u2502\n   \u2502                 Changelog: https://pnpm.io/v/12.31.0                 \u2502\n   \u2502   To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -   \u2502\n   \u2502                                                                      \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.518\n\nDone in 478ms using pnpm v10.34.10\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "setting": "10080",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "     Update available! 10.34.10 \u2192 12.31.0.                 \u2502\n   \u2502                 Changelog: https://pnpm.io/v/12.31.0                 \u2502\n   \u2502   To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -   \u2502\n   \u2502                                                                      \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.515 (1.5.518 is available)\n\nDone in 420ms using pnpm v10.34.10\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "setting": "10080",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "CHING_VERSION\u2009 Version 1.5.518 (released 41 hours ago) of electron-to-chromium does not meet the minimumReleaseAge constraint\n\nThis error happened while installing a direct dependency of <dir>/p\n\nThe latest release of electron-to-chromium is \"1.5.518\". Published at 1/1/2027\n\nIf you need the full list of all 2224 published versions run \"pnpm view electron-to-chromium versions\".\n\nIf you want to install the matched version ignoring the time it was published, you can add the package name to the minimumReleaseAgeExclude setting. Read more about it: https://pnpm.io/settings#minimumreleaseageexclude\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "setting": "10080",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\n   \u2502                                                                      \u2502\n   \u2502                Update available! 10.34.10 \u2192 12.31.0.                 \u2502\n   \u2502                 Changelog: https://pnpm.io/v/12.31.0                 \u2502\n   \u2502   To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -   \u2502\n   \u2502                                                                      \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.518\n\nDone in 357ms using pnpm v10.34.10\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "10.34.10",
+   "setting": "10080",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\n   \u2502                                                                      \u2502\n   \u2502                Update available! 10.34.10 \u2192 12.31.0.                 \u2502\n   \u2502                 Changelog: https://pnpm.io/v/12.31.0                 \u2502\n   \u2502   To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -   \u2502\n   \u2502                                                                      \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.518\n\nDone in 350ms using pnpm v10.34.10\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.2",
+   "setting": "10080",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\n   \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                          \u2502\n   \u2502   Update available! 11.1.2 \u2192 12.31.0.    \u2502\n   \u2502   Changelog: https://pnpm.io/v/12.31.0   \u2502\n   \u2502     To update, run: pnpm add -g pnpm     \u2502\n   \u2502                                          \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.518\n\nDone in 591ms using pnpm v11.1.2\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.2",
+   "setting": "10080",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "\n   \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                          \u2502\n   \u2502   Update available! 11.1.2 \u2192 12.31.0.    \u2502\n   \u2502   Changelog: https://pnpm.io/v/12.31.0   \u2502\n   \u2502     To update, run: pnpm add -g pnpm     \u2502\n   \u2502                                          \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.515 (1.5.518 is available)\n\nDone in 587ms using pnpm v11.1.2\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.2",
+   "setting": "10080",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "MATCHING_VERSION] Version 1.5.518 (released 1 day ago) of electron-to-chromium does not meet the minimumReleaseAge constraint\n\nThis error happened while installing a direct dependency of <dir>/p\n\nThe latest release of electron-to-chromium is \"1.5.518\". Published at 1/1/2027\n\nIf you need the full list of all 2224 published versions run \"pnpm view electron-to-chromium versions\".\n\nIf you want to install the matched version ignoring the time it was published, you can add the package name to the minimumReleaseAgeExclude setting. Read more about it: https://pnpm.io/settings#minimumreleaseageexclude\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.2",
+   "setting": "10080",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Lockfile is up to date, resolution step is skipped\nProgress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\n\n   \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                          \u2502\n   \u2502   Update available! 11.1.2 \u2192 12.31.0.    \u2502\n   \u2502   Changelog: https://pnpm.io/v/12.31.0   \u2502\n   \u2502     To update, run: pnpm add -g pnpm     \u2502\n   \u2502                                          \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.518\n\nDone in 433ms using pnpm v11.1.2\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.2",
+   "setting": "10080",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Lockfile is up to date, resolution step is skipped\nProgress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\n\n   \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                          \u2502\n   \u2502   Update available! 11.1.2 \u2192 12.31.0.    \u2502\n   \u2502   Changelog: https://pnpm.io/v/12.31.0   \u2502\n   \u2502     To update, run: pnpm add -g pnpm     \u2502\n   \u2502                                          \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.518\n\nDone in 438ms using pnpm v11.1.2\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.3",
+   "setting": "10080",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Progress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\n\n   \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                          \u2502\n   \u2502   Update available! 11.1.3 \u2192 12.31.0.    \u2502\n   \u2502   Changelog: https://pnpm.io/v/12.31.0   \u2502\n   \u2502     To update, run: pnpm add -g pnpm     \u2502\n   \u2502                                          \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.518\n\nDone in 593ms using pnpm v11.1.3\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.3",
+   "setting": "10080",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "\n   \u256d\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                          \u2502\n   \u2502   Update available! 11.1.3 \u2192 12.31.0.    \u2502\n   \u2502   Changelog: https://pnpm.io/v/12.31.0   \u2502\n   \u2502     To update, run: pnpm add -g pnpm     \u2502\n   \u2502                                          \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +1\n+\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\n\ndependencies:\n+ electron-to-chromium 1.5.515 (1.5.518 is available)\n\nDone in 612ms using pnpm v11.1.3\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.3",
+   "setting": "10080",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256e\n   \u2502                                          \u2502\n   \u2502   Update available! 11.1.3 \u2192 12.31.0.    \u2502\n   \u2502   Changelog: https://pnpm.io/v/12.31.0   \u2502\n   \u2502     To update, run: pnpm add -g pnpm     \u2502\n   \u2502                                          \u2502\n   \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\n\nProgress: resolved 1, reused 0, downloaded 0, added 0\n[ERR_PNPM_NO_MATURE_MATCHING_VERSION] 1 version does not meet the minimumReleaseAge constraint:\n  electron-to-chromium@1.5.518 was published at 2026-12-31T23:04:16.706Z, within the minimumReleaseAge cutoff (2026-12-26T16:16:49.324Z)\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.3",
+   "setting": "10080",
+   "case": "lock",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "EASE_AGE_VIOLATION] 1 lockfile entries failed verification:\n  electron-to-chromium@1.5.518 was published at 2026-12-31T23:02:57.000Z, within the minimumReleaseAge cutoff (2026-12-26T16:16:50.508Z)\n\nThe lockfile contains entries that the active policies reject. This can mean the lockfile is stale, or that someone committed a lockfile that bypassed the policy locally \u2014 inspect recent changes to pnpm-lock.yaml before trusting it. If the changes look expected, run \"pnpm clean --lockfile\" and then \"pnpm install\" to rebuild from a fresh resolution. Alternatively, relax the policy that flagged them.\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "11.1.3",
+   "setting": "10080",
+   "case": "frozen",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "EASE_AGE_VIOLATION] 1 lockfile entries failed verification:\n  electron-to-chromium@1.5.518 was published at 2026-12-31T23:02:57.000Z, within the minimumReleaseAge cutoff (2026-12-26T16:16:51.647Z)\n\nThe lockfile contains entries that the active policies reject. This can mean the lockfile is stale, or that someone committed a lockfile that bypassed the policy locally \u2014 inspect recent changes to pnpm-lock.yaml before trusting it. If the changes look expected, run \"pnpm clean --lockfile\" and then \"pnpm install\" to rebuild from a fresh resolution. Alternatively, relax the policy that flagged them.\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "setting": "10080",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Progress: resolved 0, reused 0, downloaded 1, added 0\nPackages are hard linked from the content-addressable store to the virtual store.\n  Content-addressable store is at: <dir>/xdgd/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nPackages: +1 (100% downloaded)\n\u2193\nDone in 134ms using pnpm v12.31.0\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "setting": "10080",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "Progress: resolved 0, reused 0, downloaded 1, added 0\nPackages are hard linked from the content-addressable store to the virtual store.\n  Content-addressable store is at: <dir>/xdgd/pnpm/store/v11\n  Virtual store is at:             node_modules/.pnpm\nProgress: resolved 1, reused 0, downloaded 1, added 1, done\nPackages: +1 (100% downloaded)\n\u2193\nDone in 227ms using pnpm v12.31.0\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "setting": "10080",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "Error: ERR_PNPM_NO_MATURE_MATCHING_VERSION\n\n  \u00d7 installing dependencies\n  \u2570\u2500\u25b6 1 version does not meet the minimumReleaseAge constraint:\n        electron-to-chromium@1.5.518 was published at 2026-12-31T23:04:16.706Z, within the minimumReleaseAge cutoff (2026-12-26T16:16:54.927Z)\n  help: Run the install interactively to approve these picks, add them to minimumReleaseAgeExclude in pnpm-workspace.yaml, or wait for the packages to mature (move referenceTime forward if it is set).\n\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "setting": "10080",
+   "case": "lock",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "tron-to-chromium@1.5.518 was published at 2026-12-31T23:02:57.000Z, within the minimumReleaseAge cutoff (2026-12-26T16:16:55.313Z)\n  help: The lockfile contains entries that the active policies reject. This can mean the lockfile is stale, or that someone committed a lockfile that bypassed the policy locally \u2014 inspect recent changes to pnpm-lock.yaml before trusting it. If the changes look expected, run \"pnpm clean --lockfile\" and then \"pnpm install\" to rebuild from a fresh resolution. If the fresh resolution still fails and you trust the affected packages, relax the policy that flagged them.\n\n"
+  },
+  {
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "setting": "10080",
+   "case": "frozen",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "tron-to-chromium@1.5.518 was published at 2026-12-31T23:02:57.000Z, within the minimumReleaseAge cutoff (2026-12-26T16:16:55.666Z)\n  help: The lockfile contains entries that the active policies reject. This can mean the lockfile is stale, or that someone committed a lockfile that bypassed the policy locally \u2014 inspect recent changes to pnpm-lock.yaml before trusting it. If the changes look expected, run \"pnpm clean --lockfile\" and then \"pnpm install\" to rebuild from a fresh resolution. If the fresh resolution still fails and you trust the affected packages, relax the policy that flagged them.\n\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "\"7d\"",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0085: \u2502 + electron-to-chromium@npm:1.5.518\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 289ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "\"7d\"",
+   "case": "range",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0085: \u2502 + electron-to-chromium@npm:1.5.518\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 291ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "\"7d\"",
+   "case": "exact",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0085: \u2502 + electron-to-chromium@npm:1.5.518\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 249ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "\"7d\"",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 142ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "\"7d\"",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 138ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "10080",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0085: \u2502 + electron-to-chromium@npm:1.5.518\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 296ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "10080",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0085: \u2502 + electron-to-chromium@npm:1.5.515\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.12 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 251ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "10080",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0082: \u2502 electron-to-chromium@npm:1.5.518: No candidates found\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Failed with errors in 0s 150ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "10080",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 134ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.10.3",
+   "setting": "10080",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.10.3\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 134ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "setting": "\"7d\"",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.19.0\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0085: \u2502 + electron-to-chromium@npm:1.5.518\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 295ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "setting": "\"7d\"",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.19.0\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0085: \u2502 + electron-to-chromium@npm:1.5.515\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.12 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 253ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "setting": "\"7d\"",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.19.0\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0016: \u2502 electron-to-chromium@npm:1.5.518: All versions satisfying \"1.5.518\" are quarantined\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Failed with errors in 0s 149ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "setting": "\"7d\"",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.19.0\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 147ms\n"
+  },
+  {
+   "tool": "yarn",
+   "version": "4.19.0",
+   "setting": "\"7d\"",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "\u27a4 YN0000: \u00b7 Yarn 4.19.0\n\u27a4 YN0000: \u250c Resolution step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Fetch step\n\u27a4 YN0013: \u2502 A package was added to the project (+ 212.37 KiB).\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u250c Link step\n\u27a4 YN0000: \u2514 Completed\n\u27a4 YN0000: \u00b7 Done in 0s 161ms\n"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "setting": "604800",
+   "case": "control",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "bun install v1.5.0 (9749a871a)\n\n+ electron-to-chromium@1.5.518\n\n1 package installed [93.00ms]\nResolving dependencies\nResolved, downloaded and extracted [4]\nSaved lockfile\n"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "setting": "604800",
+   "case": "range",
+   "installed": "1.5.515",
+   "exit": 0,
+   "verdict": "held",
+   "output": "bun install v1.5.0 (9749a871a)\n\n+ electron-to-chromium@1.5.515\n\n1 package installed [137.00ms]\nResolving dependencies\nResolved, downloaded and extracted [4]\nSaved lockfile\n"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "setting": "604800",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "bun install v1.5.0 (9749a871a)\nResolving dependencies\nResolved, downloaded and extracted [2]\nerror: No version matching \"1.5.518\" found for specifier \"electron-to-chromium\" (blocked by minimum-release-age: 604800 seconds)\nerror: electron-to-chromium@1.5.518 failed to resolve\n"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "setting": "604800",
+   "case": "lock",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "bun install v1.5.0 (9749a871a)\n\n+ electron-to-chromium@1.5.518\n\n1 package installed [28.00ms]\n"
+  },
+  {
+   "tool": "bun",
+   "version": "1.5.0",
+   "setting": "604800",
+   "case": "frozen",
+   "installed": "1.5.518",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "bun install v1.5.0 (9749a871a)\n\n+ electron-to-chromium@1.5.518\n\n1 package installed [28.00ms]\n"
+  },
+  {
+   "tool": "pip",
+   "version": "24.0",
+   "setting": "7 days",
+   "case": "control",
+   "installed": "1.45.11",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Collecting boto3>=1.45.8\n  Downloading boto3-1.45.11-py3-none-any.whl.metadata (7.6 kB)\nDownloading boto3-1.45.11-py3-none-any.whl (140 kB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 141.0/141.0 kB 3.5 MB/s eta 0:00:00\nInstalling collected packages: boto3\nSuccessfully installed boto3-1.45.11\n"
+  },
+  {
+   "tool": "pip",
+   "version": "24.0",
+   "setting": "7 days",
+   "case": "range",
+   "installed": null,
+   "exit": 2,
+   "verdict": "error, no such option",
+   "output": "\nUsage:   \n  <dir>/p/.venv/bin/python -m pip install [options] <requirement specifier> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] -r <requirements file> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <vcs project url> ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <local project path> ...\n  <dir>/p/.venv/bin/python -m pip install [options] <archive url/path> ...\n\nno such option: --uploaded-prior-to\n"
+  },
+  {
+   "tool": "pip",
+   "version": "24.0",
+   "setting": "7 days",
+   "case": "exact",
+   "installed": null,
+   "exit": 2,
+   "verdict": "error, no such option",
+   "output": "\nUsage:   \n  <dir>/p/.venv/bin/python -m pip install [options] <requirement specifier> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] -r <requirements file> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <vcs project url> ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <local project path> ...\n  <dir>/p/.venv/bin/python -m pip install [options] <archive url/path> ...\n\nno such option: --uploaded-prior-to\n"
+  },
+  {
+   "tool": "pip",
+   "version": "24.0",
+   "setting": "7 days",
+   "case": "env",
+   "installed": "1.45.11",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Collecting boto3>=1.45.8\n  Downloading boto3-1.45.11-py3-none-any.whl.metadata (7.6 kB)\nDownloading boto3-1.45.11-py3-none-any.whl (140 kB)\n   \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 141.0/141.0 kB 3.3 MB/s eta 0:00:00\nInstalling collected packages: boto3\nSuccessfully installed boto3-1.45.11\n"
+  },
+  {
+   "tool": "pip",
+   "version": "25.3",
+   "setting": "7 days",
+   "case": "control",
+   "installed": "1.45.11",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Collecting boto3>=1.45.8\n  Downloading boto3-1.45.11-py3-none-any.whl.metadata (7.6 kB)\nDownloading boto3-1.45.11-py3-none-any.whl (140 kB)\nInstalling collected packages: boto3\nSuccessfully installed boto3-1.45.11\n"
+  },
+  {
+   "tool": "pip",
+   "version": "25.3",
+   "setting": "7 days",
+   "case": "range",
+   "installed": null,
+   "exit": 2,
+   "verdict": "error, no such option",
+   "output": "\nUsage:   \n  <dir>/p/.venv/bin/python -m pip install [options] <requirement specifier> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] -r <requirements file> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <vcs project url> ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <local project path> ...\n  <dir>/p/.venv/bin/python -m pip install [options] <archive url/path> ...\n\nno such option: --uploaded-prior-to\n"
+  },
+  {
+   "tool": "pip",
+   "version": "25.3",
+   "setting": "7 days",
+   "case": "exact",
+   "installed": null,
+   "exit": 2,
+   "verdict": "error, no such option",
+   "output": "\nUsage:   \n  <dir>/p/.venv/bin/python -m pip install [options] <requirement specifier> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] -r <requirements file> [package-index-options] ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <vcs project url> ...\n  <dir>/p/.venv/bin/python -m pip install [options] [-e] <local project path> ...\n  <dir>/p/.venv/bin/python -m pip install [options] <archive url/path> ...\n\nno such option: --uploaded-prior-to\n"
+  },
+  {
+   "tool": "pip",
+   "version": "25.3",
+   "setting": "7 days",
+   "case": "env",
+   "installed": "1.45.11",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Collecting boto3>=1.45.8\n  Downloading boto3-1.45.11-py3-none-any.whl.metadata (7.6 kB)\nDownloading boto3-1.45.11-py3-none-any.whl (140 kB)\nInstalling collected packages: boto3\nSuccessfully installed boto3-1.45.11\n"
+  },
+  {
+   "tool": "pip",
+   "version": "26.3.1",
+   "setting": "7 days",
+   "case": "control",
+   "installed": "1.45.11",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Collecting boto3>=1.45.8\n  Downloading boto3-1.45.11-py3-none-any.whl.metadata (7.6 kB)\nDownloading boto3-1.45.11-py3-none-any.whl (140 kB)\nInstalling collected packages: boto3\nSuccessfully installed boto3-1.45.11\n"
+  },
+  {
+   "tool": "pip",
+   "version": "26.3.1",
+   "setting": "7 days",
+   "case": "range",
+   "installed": "1.45.8",
+   "exit": 0,
+   "verdict": "held",
+   "output": "Collecting boto3>=1.45.8\n  Downloading boto3-1.45.8-py3-none-any.whl.metadata (7.6 kB)\nDownloading boto3-1.45.8-py3-none-any.whl (140 kB)\nInstalling collected packages: boto3\nSuccessfully installed boto3-1.45.8\n"
+  },
+  {
+   "tool": "pip",
+   "version": "26.3.1",
+   "setting": "7 days",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "101, 1.43.102, 1.43.103, 1.43.104, 1.43.105, 1.43.106, 1.43.107, 1.43.108, 1.43.109, 1.43.110, 1.43.111, 1.43.112, 1.43.113, 1.43.114, 1.43.115, 1.43.116, 1.43.117, 1.43.118, 1.43.119, 1.43.120, 1.43.121, 1.43.122, 1.43.123, 1.43.124, 1.43.125, 1.43.126, 1.43.127, 1.44.0, 1.44.1, 1.44.2, 1.44.3, 1.44.4, 1.44.5, 1.44.6, 1.44.7, 1.44.8, 1.44.9, 1.44.10, 1.44.11, 1.44.12, 1.44.13, 1.44.14, 1.44.15, 1.44.16, 1.44.17, 1.44.18, 1.44.19, 1.44.20, 1.44.21, 1.44.22, 1.44.23, 1.45.0, 1.45.1, 1.45.2, 1.45.3, 1.45.4, 1.45.5, 1.45.6, 1.45.7, 1.45.8)\nERROR: No matching distribution found for boto3==1.45.11\n"
+  },
+  {
+   "tool": "pip",
+   "version": "26.3.1",
+   "setting": "7 days",
+   "case": "env",
+   "installed": "1.45.8",
+   "exit": 0,
+   "verdict": "held",
+   "output": "Collecting boto3>=1.45.8\n  Downloading boto3-1.45.8-py3-none-any.whl.metadata (7.6 kB)\nDownloading boto3-1.45.8-py3-none-any.whl (140 kB)\nInstalling collected packages: boto3\nSuccessfully installed boto3-1.45.8\n"
+  },
+  {
+   "tool": "uv",
+   "version": "0.14.0",
+   "setting": "7 days",
+   "case": "control",
+   "installed": "1.45.11",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Resolved 1 package in 169ms\nPrepared 1 package in 106ms\nInstalled 1 package in 1ms\n + boto3==1.45.11\n"
+  },
+  {
+   "tool": "uv",
+   "version": "0.14.0",
+   "setting": "7 days",
+   "case": "range",
+   "installed": "1.45.8",
+   "exit": 0,
+   "verdict": "held",
+   "output": "Resolved 1 package in 226ms\nPrepared 1 package in 82ms\nInstalled 1 package in 2ms\n + boto3==1.45.8\n"
+  },
+  {
+   "tool": "uv",
+   "version": "0.14.0",
+   "setting": "7 days",
+   "case": "exact",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "error: No solution found when resolving dependencies\n  cause: Because there is no version of boto3==1.45.11 and you require boto3==1.45.11, we can conclude that your requirements are unsatisfiable.\n\nhint: `boto3` was filtered by `exclude-newer` to only include packages uploaded before 2026-12-26T16:17:34.015758372Z. The requested version, v1.45.11, was published at 2026-12-30T20:37:43.657Z. Consider using `exclude-newer-package` to override the cutoff for this package.\n"
+  },
+  {
+   "tool": "uv",
+   "version": "0.14.0",
+   "setting": "7 days",
+   "case": "env",
+   "installed": "1.45.8",
+   "exit": 0,
+   "verdict": "held",
+   "output": "Resolved 1 package in 183ms\nPrepared 1 package in 101ms\nInstalled 1 package in 2ms\n + boto3==1.45.8\n"
+  },
+  {
+   "tool": "uv",
+   "version": "0.14.0",
+   "setting": "7 days",
+   "case": "sync-lock",
+   "installed": "1.45.8",
+   "exit": 0,
+   "verdict": "held",
+   "output": "Using CPython 3.15.3 interpreter at: ~/.local/bin/python3.15\nCreating virtual environment at: .venv\nResolving despite existing lockfile: Global exclude-newer cutoff set: 2026-12-26T16:17:37.80490385Z\nResolved 8 packages in 115ms\nDownloading botocore (16.9MiB)\n Downloaded botocore\nPrepared 7 packages in 301ms\nInstalled 7 packages in 47ms\n + boto3==1.45.8\n + botocore==1.45.8\n + jmespath==1.1.0\n + python-dateutil==4.0.0\n + s3transfer==0.19.5\n + tzdata==2026.6\n + urllib3==2.8.1\n"
+  },
+  {
+   "tool": "uv",
+   "version": "0.14.0",
+   "setting": "7 days",
+   "case": "sync-frozen",
+   "installed": "1.45.11",
+   "exit": 0,
+   "verdict": "INSTALLED",
+   "output": "Using CPython 3.15.3 interpreter at: ~/.local/bin/python3.15\nCreating virtual environment at: .venv\nDownloading botocore (16.9MiB)\n Downloaded botocore\nPrepared 7 packages in 341ms\nInstalled 7 packages in 51ms\n + boto3==1.45.11\n + botocore==1.45.11\n + jmespath==1.1.0\n + python-dateutil==4.0.0\n + s3transfer==0.19.5\n + tzdata==2026.6\n + urllib3==2.8.1\n"
+  },
+  {
+   "tool": "uv",
+   "version": "0.14.0",
+   "setting": "7 days",
+   "case": "sync-locked",
+   "installed": null,
+   "exit": 1,
+   "verdict": "refused",
+   "output": "Using CPython 3.15.3 interpreter at: ~/.local/bin/python3.15\nCreating virtual environment at: .venv\nResolving despite existing lockfile: Global exclude-newer cutoff set: 2026-12-26T16:17:39.677652735Z\nResolved 8 packages in 111ms\nerror: The lockfile at `uv.lock` needs to be updated, but `--locked` was provided.\n  cause: Global exclude-newer cutoff set: 2026-12-26T16:17:39.789653716Z\n\nhint: To update the lockfile, run `uv lock`.\n"
+  }
+ ]
+}
